@@ -1,8 +1,0 @@
-# ninja log v7
-1	226	1786121708786522154	CMakeFiles/RPG_Game.dir/src/inventory.cpp.o	c313bd5dc1f0de2c
-0	18	1785778360746377176	CMakeFiles/RPG_Game.dir/src/building.cpp.o	94db5c0d06961eb8
-0	18	1785778360747939061	CMakeFiles/RPG_Game.dir/src/equipment.cpp.o	25e202b7bd466f25
-1	165	1786121708786855611	CMakeFiles/RPG_Game.dir/src/player.cpp.o	ee13f4939949a8a7
-1	215	1786121994384394865	CMakeFiles/RPG_Game.dir/src/main.cpp.o	864eed0d205d2b1d
-215	254	1786121994598004270	RPG_Game	85e0d7c52f2dc0b0
-1	174	1786121994384006628	CMakeFiles/RPG_Game.dir/src/commandParser.cpp.o	f927bfcf290147db

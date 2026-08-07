@@ -1,3 +1,0 @@
-/home/marekfrydrychova/Documents/repos/RPG_Game/build/CMakeFiles/RPG_Game.dir
-/home/marekfrydrychova/Documents/repos/RPG_Game/build/CMakeFiles/edit_cache.dir
-/home/marekfrydrychova/Documents/repos/RPG_Game/build/CMakeFiles/rebuild_cache.dir

@@ -1,6 +1,7 @@
 #pragma once
 #include <string>
-#include "inventory.hpp"
+
+#include <inventory.hpp>
 
 class Player {
 private:

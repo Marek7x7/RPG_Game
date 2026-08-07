@@ -1,7 +1,9 @@
 #include <iostream>
 #include <string>
+
 #include <player.hpp>
 #include <inventory.hpp>
+#include <commandParser.hpp>
 
 int main() {
     std::string userName;
@@ -21,7 +23,7 @@ int main() {
     {
         std::cout << "> ";
         std::getline(std::cin, userInput);
-        
+        command(userInput);
     }
     
     

@@ -58,6 +58,15 @@ build CMakeFiles/RPG_Game.dir/src/building.cpp.o: CXX_COMPILER__RPG_Game_unscann
   OBJECT_FILE_DIR = CMakeFiles/RPG_Game.dir/src
   TARGET_SUPPORT_DIR = CMakeFiles/RPG_Game.dir
 
+build CMakeFiles/RPG_Game.dir/src/commandParser.cpp.o: CXX_COMPILER__RPG_Game_unscanned_Debug /home/marekfrydrychova/Documents/repos/RPG_Game/src/commandParser.cpp || cmake_object_order_depends_target_RPG_Game
+  CONFIG = Debug
+  DEP_FILE = CMakeFiles/RPG_Game.dir/src/commandParser.cpp.o.d
+  FLAGS = -g -std=gnu++17
+  INCLUDES = -I/home/marekfrydrychova/Documents/repos/RPG_Game/include
+  OBJECT_DIR = CMakeFiles/RPG_Game.dir
+  OBJECT_FILE_DIR = CMakeFiles/RPG_Game.dir/src
+  TARGET_SUPPORT_DIR = CMakeFiles/RPG_Game.dir
+
 build CMakeFiles/RPG_Game.dir/src/equipment.cpp.o: CXX_COMPILER__RPG_Game_unscanned_Debug /home/marekfrydrychova/Documents/repos/RPG_Game/src/equipment.cpp || cmake_object_order_depends_target_RPG_Game
   CONFIG = Debug
   DEP_FILE = CMakeFiles/RPG_Game.dir/src/equipment.cpp.o.d
@@ -102,7 +111,7 @@ build CMakeFiles/RPG_Game.dir/src/player.cpp.o: CXX_COMPILER__RPG_Game_unscanned
 #############################################
 # Link the executable RPG_Game
 
-build RPG_Game: CXX_EXECUTABLE_LINKER__RPG_Game_Debug CMakeFiles/RPG_Game.dir/src/building.cpp.o CMakeFiles/RPG_Game.dir/src/equipment.cpp.o CMakeFiles/RPG_Game.dir/src/inventory.cpp.o CMakeFiles/RPG_Game.dir/src/main.cpp.o CMakeFiles/RPG_Game.dir/src/player.cpp.o
+build RPG_Game: CXX_EXECUTABLE_LINKER__RPG_Game_Debug CMakeFiles/RPG_Game.dir/src/building.cpp.o CMakeFiles/RPG_Game.dir/src/commandParser.cpp.o CMakeFiles/RPG_Game.dir/src/equipment.cpp.o CMakeFiles/RPG_Game.dir/src/inventory.cpp.o CMakeFiles/RPG_Game.dir/src/main.cpp.o CMakeFiles/RPG_Game.dir/src/player.cpp.o
   CONFIG = Debug
   DEP_FILE = CMakeFiles/RPG_Game.dir/link.d
   FLAGS = -g

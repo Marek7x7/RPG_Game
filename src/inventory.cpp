@@ -1,4 +1,4 @@
-#include "inventory.hpp"
+#include <inventory.hpp>
 
 Inventory::Inventory() {}
 

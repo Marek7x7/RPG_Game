@@ -1,5 +1,6 @@
 #pragma once
 #include <string>
+#include "inventory.hpp"
 
 class Player {
 private:
@@ -7,6 +8,7 @@ private:
     int level;
     int damage;
     int defense;
+    Inventory inventory;
 
 public:
     Player(std::string t_name, int t_level, int t_damage, int t_defense);
@@ -16,4 +18,7 @@ public:
     int getLevel() const;
     int getDamage() const;
     int getDefense() const;
+
+    Inventory& getInvetory() { return inventory; }
+    const Inventory& getInvetory() const { return inventory; }
 };

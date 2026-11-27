@@ -1,1 +1,4 @@
-#pragma once
+#ifndef RPG_GAME_BUILDING_HPP
+#define RPG_GAME_BUILDING_HPP
+
+#endif

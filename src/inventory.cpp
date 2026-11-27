@@ -1,8 +1,5 @@
-#include <inventory.hpp>
+#include "inventory.hpp"
 
-Inventory::Inventory() {}
-
-Inventory::~Inventory() {}
 
 bool Inventory::hasItem(const std::string& itemName) const {
     return items.find(itemName) != items.end();

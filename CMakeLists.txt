@@ -5,6 +5,8 @@ project(RPG_Game CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
+set(CMAKE_CXX_EXTENSIONS OFF)
+
 # Point CMake to your header files directory
 include_directories(include)
 
@@ -13,3 +15,5 @@ file(GLOB SOURCES "src/*.cpp")
 
 # Define the final executable name and its source files
 add_executable(RPG_Game ${SOURCES})
+
+target_compile_options(RPG_Game PRIVATE -Wall -Wextra -Wpedantic)

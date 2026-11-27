@@ -24,7 +24,7 @@ int main() {
         if (!std::getline(std::cin, userInput) || userInput == "q" || userInput == "quit") {
             break;
         }
-        command(userInput);
+        command(userInput, hero);
     }
     
     return 0;

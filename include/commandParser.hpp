@@ -1,11 +1,16 @@
-#pragma once
+#ifndef RPG_GAME_COMMANDPARSER_HPP
+#define RPG_GAME_COMMANDPARSER_HPP
 #include <string>
 
-struct commandParser
+#include "player.hpp"
+
+struct CommandParser
 {
     std::string action;
-    int quantity = 0;
     std::string item;
+    int quantity = 0;
 };
 
-void command (std::string& input);
+void command (std::string& input, Player& player);
+
+#endif

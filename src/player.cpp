@@ -1,12 +1,12 @@
-#include <player.hpp>
+#include <utility>
+
+#include "player.hpp"
 
 Player::Player(std::string t_name, int t_level, int t_damage, int t_defense)
-    : name(t_name), level(t_level), damage(t_damage), defense(t_defense) {}
-
-Player::~Player() {}
+    : name(std::move(t_name)), level(t_level), damage(t_damage), defense(t_defense) {}
 
 
-std::string Player::getName() const {
+const std::string& Player::getName() const {
     return name;
 }
 
